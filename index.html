@@ -244,16 +244,12 @@
         </aside>
 
         <!-- Hero Banner -->
-        <div class="hero-banner" style="background: #e3f0f7;">
-          <img src="Image/banner.png" alt="Headphones" class="hero-banner-img"
-            style="width: 100%; object-fit: contain; object-position: right center; right: 20px;" />
+        <div class="hero-banner">
+          <img src="Image/banner.png" alt="Headphones" class="hero-banner-img" />
           <div class="hero-banner-content">
-            <span
-              style="font-size:32px; font-weight: 300; display: block; margin-bottom: 5px; color: var(--dark);">Latest
-              trending</span>
-            <h1 style="color: var(--dark); font-size: 38px; margin-bottom: 24px;">Electronic items</h1>
-            <a href="shop.html" class="btn btn-primary"
-              style="background: #fff; color: var(--dark); border-color: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.1); padding: 10px 24px; font-weight: 600;">
+            <span class="banner-subtitle">Latest trending</span>
+            <h1 class="banner-title">Electronic items</h1>
+            <a href="shop.html" class="btn btn-primary banner-btn">
               Learn more
             </a>
           </div>
@@ -294,89 +290,57 @@
   <!-- ======================== DEALS & OFFERS ======================== -->
   <section class="deals-section" aria-label="Deals and Offers">
     <div class="container">
-      <div
-        style="display: flex; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden;">
+      <div class="deals-box">
         <!-- Left Side Timer -->
-        <div style="padding: 20px; border-right: 1px solid var(--border); width: 250px; flex-shrink: 0;">
-          <h2 style="font-size: 20px; font-weight: 600; color: var(--dark); margin-bottom: 4px;">Deals and offers</h2>
-          <p style="color: var(--muted); font-size: 14px; margin-bottom: 16px;">Hygiene equipments</p>
-          <div class="countdown-timer" aria-label="Countdown timer" style="display: flex; gap: 6px;">
-            <div
-              style="background: #606060; color: #fff; padding: 6px 8px; border-radius: 4px; text-align: center; min-width: 44px;">
-              <span class="num" id="countdown-days"
-                style="display: block; font-size: 16px; font-weight: 600; line-height: 1;">04</span>
-              <span class="label"
-                style="display: block; font-size: 11px; font-weight: 400; opacity: 0.8; margin-top: 2px;">Days</span>
+        <div class="deals-info">
+          <h2 class="deals-title">Deals and offers</h2>
+          <p class="deals-subtitle">Hygiene equipments</p>
+          <div class="countdown-timer" aria-label="Countdown timer">
+            <div class="timer-unit">
+              <span class="num" id="countdown-days">04</span>
+              <span class="label">Days</span>
             </div>
-            <div
-              style="background: #606060; color: #fff; padding: 6px 8px; border-radius: 4px; text-align: center; min-width: 44px;">
-              <span class="num" id="countdown-hours"
-                style="display: block; font-size: 16px; font-weight: 600; line-height: 1;">13</span>
-              <span class="label"
-                style="display: block; font-size: 11px; font-weight: 400; opacity: 0.8; margin-top: 2px;">Hour</span>
+            <div class="timer-unit">
+              <span class="num" id="countdown-hours">13</span>
+              <span class="label">Hour</span>
             </div>
-            <div
-              style="background: #606060; color: #fff; padding: 6px 8px; border-radius: 4px; text-align: center; min-width: 44px;">
-              <span class="num" id="countdown-mins"
-                style="display: block; font-size: 16px; font-weight: 600; line-height: 1;">34</span>
-              <span class="label"
-                style="display: block; font-size: 11px; font-weight: 400; opacity: 0.8; margin-top: 2px;">Min</span>
+            <div class="timer-unit">
+              <span class="num" id="countdown-mins">34</span>
+              <span class="label">Min</span>
             </div>
-            <div
-              style="background: #606060; color: #fff; padding: 6px 8px; border-radius: 4px; text-align: center; min-width: 44px;">
-              <span class="num" id="countdown-secs"
-                style="display: block; font-size: 16px; font-weight: 600; line-height: 1;">56</span>
-              <span class="label"
-                style="display: block; font-size: 11px; font-weight: 400; opacity: 0.8; margin-top: 2px;">Sec</span>
+            <div class="timer-unit">
+              <span class="num" id="countdown-secs">56</span>
+              <span class="label">Sec</span>
             </div>
           </div>
         </div>
 
         <!-- Right Side Products Grid -->
-        <div style="display: flex; flex: 1; overflow-x: auto;">
-          <div
-            style="flex: 1; text-align: center; padding: 20px 10px; border-right: 1px solid var(--border); min-width: 140px;">
-            <img src="Image/tech/1.png" alt="Smart watches"
-              style="max-height: 100px; object-fit: contain; margin-bottom: 12px; max-width: 100%;" />
-            <div style="font-size: 14px; color: var(--dark); margin-bottom: 8px;">Smart watches</div>
-            <div
-              style="display: inline-block; background: #ffe3e3; color: #eb001b; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 500;">
-              -25%</div>
+        <div class="deals-products">
+          <div class="deal-product">
+            <img src="Image/tech/1.png" alt="Smart watches" />
+            <div class="deal-name">Smart watches</div>
+            <div class="deal-discount">-25%</div>
           </div>
-          <div
-            style="flex: 1; text-align: center; padding: 20px 10px; border-right: 1px solid var(--border); min-width: 140px;">
-            <img src="Image/tech/2.png" alt="Laptops"
-              style="max-height: 100px; object-fit: contain; margin-bottom: 12px; max-width: 100%;" />
-            <div style="font-size: 14px; color: var(--dark); margin-bottom: 8px;">Laptops</div>
-            <div
-              style="display: inline-block; background: #ffe3e3; color: #eb001b; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 500;">
-              -15%</div>
+          <div class="deal-product">
+            <img src="Image/tech/2.png" alt="Laptops" />
+            <div class="deal-name">Laptops</div>
+            <div class="deal-discount">-15%</div>
           </div>
-          <div
-            style="flex: 1; text-align: center; padding: 20px 10px; border-right: 1px solid var(--border); min-width: 140px;">
-            <img src="Image/tech/6.png" alt="GoPro cameras"
-              style="max-height: 100px; object-fit: contain; margin-bottom: 12px; max-width: 100%;" />
-            <div style="font-size: 14px; color: var(--dark); margin-bottom: 8px;">GoPro cameras</div>
-            <div
-              style="display: inline-block; background: #ffe3e3; color: #eb001b; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 500;">
-              -40%</div>
+          <div class="deal-product">
+            <img src="Image/tech/6.png" alt="GoPro cameras" />
+            <div class="deal-name">GoPro cameras</div>
+            <div class="deal-discount">-40%</div>
           </div>
-          <div
-            style="flex: 1; text-align: center; padding: 20px 10px; border-right: 1px solid var(--border); min-width: 140px;">
-            <img src="Image/tech/4.png" alt="Headphones"
-              style="max-height: 100px; object-fit: contain; margin-bottom: 12px; max-width: 100%;" />
-            <div style="font-size: 14px; color: var(--dark); margin-bottom: 8px;">Headphones</div>
-            <div
-              style="display: inline-block; background: #ffe3e3; color: #eb001b; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 500;">
-              -25%</div>
+          <div class="deal-product">
+            <img src="Image/tech/4.png" alt="Headphones" />
+            <div class="deal-name">Headphones</div>
+            <div class="deal-discount">-25%</div>
           </div>
-          <div style="flex: 1; text-align: center; padding: 20px 10px; min-width: 140px;">
-            <img src="Image/tech/7.png" alt="Canon cameras"
-              style="max-height: 100px; object-fit: contain; margin-bottom: 12px; max-width: 100%;" />
-            <div style="font-size: 14px; color: var(--dark); margin-bottom: 8px;">Canon cameras</div>
-            <div
-              style="display: inline-block; background: #ffe3e3; color: #eb001b; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 500;">
-              -25%</div>
+          <div class="deal-product">
+            <img src="Image/tech/7.png" alt="Canon cameras" />
+            <div class="deal-name">Canon cameras</div>
+            <div class="deal-discount">-25%</div>
           </div>
         </div>
       </div>
@@ -384,102 +348,75 @@
   </section>
 
   <!-- ======================== HOME & OUTDOOR SECTION ======================== -->
-  <section class="cat-section" aria-label="Home and Outdoor" style="margin-top: 20px;">
+  <section class="cat-section" aria-label="Home and Outdoor">
     <div class="container">
-      <div
-        style="display: flex; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden;">
+      <div class="cat-box">
         <!-- Left Banner -->
-        <div
-          style="width: 280px; position: relative; flex-shrink: 0; background-image: url('Image/interior/1.png'); background-size: cover; background-position: center;">
-          <div
-            style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(243,234,213,0.9), rgba(243,234,213,0.4));">
-          </div>
-          <div style="position: relative; z-index: 1; padding: 24px;">
-            <h2
-              style="font-size: 20px; font-weight: 600; color: var(--dark); margin-bottom: 16px; width: 60%; line-height: 1.2;">
-              Home and outdoor</h2>
-            <a href="shop.html" class="btn btn-sm"
-              style="background: #fff; color: var(--dark); border-radius: 6px; padding: 8px 16px; font-weight: 500; display: inline-block; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">Source
-              now</a>
+        <div class="cat-banner home-outdoor-banner">
+          <div class="cat-banner-overlay"></div>
+          <div class="cat-banner-content">
+            <h2 class="cat-banner-title">Home and outdoor</h2>
+            <a href="shop.html" class="btn btn-sm cat-banner-btn">Source now</a>
           </div>
         </div>
 
         <!-- Right Grid -->
-        <div style="flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr);">
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Soft chairs</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 19</div>
+        <div class="cat-items-grid">
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Soft chairs</div>
+              <div class="cat-item-price">From<br />USD 19</div>
             </div>
-            <img src="Image/interior/2.png" alt="Soft chairs"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/interior/2.png" alt="Soft chairs" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Sofa & chair</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 19</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Sofa & chair</div>
+              <div class="cat-item-price">From<br />USD 19</div>
             </div>
-            <img src="Image/interior/4.png" alt="Sofa & chair"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/interior/4.png" alt="Sofa & chair" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Kitchen dishes
-              </div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 19</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Kitchen dishes</div>
+              <div class="cat-item-price">From<br />USD 19</div>
             </div>
-            <img src="Image/interior/5.png" alt="Kitchen dishes"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/interior/5.png" alt="Kitchen dishes" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Smart watches
-              </div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 19</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Smart watches</div>
+              <div class="cat-item-price">From<br />USD 19</div>
             </div>
-            <img src="Image/interior/8.png" alt="Smart watches"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/interior/8.png" alt="Smart watches" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Kitchen mixer
-              </div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 100</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Kitchen mixer</div>
+              <div class="cat-item-price">From<br />USD 100</div>
             </div>
-            <img src="Image/interior/9.png" alt="Kitchen mixer"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/interior/9.png" alt="Kitchen mixer" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Blenders</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 39</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Blenders</div>
+              <div class="cat-item-price">From<br />USD 39</div>
             </div>
-            <img src="Image/tech/5.png" alt="Blenders"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/5.png" alt="Blenders" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Home appliance
-              </div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 19</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Home appliance</div>
+              <div class="cat-item-price">From<br />USD 19</div>
             </div>
-            <img src="Image/interior/7.png" alt="Home appliance"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/interior/7.png" alt="Home appliance" class="cat-item-img" />
           </div>
-          <div style="padding: 16px; display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Coffee maker</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 10</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Coffee maker</div>
+              <div class="cat-item-price">From<br />USD 10</div>
             </div>
-            <img src="Image/interior/6.png" alt="Coffee maker"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/interior/6.png" alt="Coffee maker" class="cat-item-img" />
           </div>
         </div>
       </div>
@@ -487,101 +424,75 @@
   </section>
 
   <!-- ======================== CONSUMER ELECTRONICS SECTION ======================== -->
-  <section class="cat-section" aria-label="Consumer Electronics" style="margin-top: 20px;">
+  <section class="cat-section" aria-label="Consumer Electronics">
     <div class="container">
-      <div
-        style="display: flex; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden;">
+      <div class="cat-box">
         <!-- Left Banner -->
-        <div
-          style="width: 280px; position: relative; flex-shrink: 0; background-image: url('Image/consumer\ pic.png'); background-size: cover; background-position: center;">
-          <div
-            style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(243,234,213,0.9), rgba(243,234,213,0.4));">
-          </div>
-          <div style="position: relative; z-index: 1; padding: 24px;">
-            <h2
-              style="font-size: 20px; font-weight: 600; color: var(--dark); margin-bottom: 16px; width: 60%; line-height: 1.2;">
-              Consumer Electronics and gadgets</h2>
-            <a href="shop.html" class="btn btn-sm"
-              style="background: #fff; color: var(--dark); border-radius: 6px; padding: 8px 16px; font-weight: 500; display: inline-block; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">Source
-              now</a>
+        <div class="cat-banner electronics-banner">
+          <div class="cat-banner-overlay"></div>
+          <div class="cat-banner-content">
+            <h2 class="cat-banner-title">Consumer Electronics and gadgets</h2>
+            <a href="shop.html" class="btn btn-sm cat-banner-btn">Source now</a>
           </div>
         </div>
 
         <!-- Right Grid -->
-        <div style="flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr);">
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Smart watches
-              </div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 19</div>
+        <div class="cat-items-grid">
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Smart watches</div>
+              <div class="cat-item-price">From<br />USD 19</div>
             </div>
-            <img src="Image/tech/1.png" alt="Smart watches"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/1.png" alt="Smart watches" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Cameras</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 89</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Cameras</div>
+              <div class="cat-item-price">From<br />USD 89</div>
             </div>
-            <img src="Image/tech/6.png" alt="Cameras"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/6.png" alt="Cameras" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Headphones</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 10</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Headphones</div>
+              <div class="cat-item-price">From<br />USD 10</div>
             </div>
-            <img src="Image/tech/4.png" alt="Headphones"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/4.png" alt="Headphones" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Smart watches
-              </div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 90</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Smart watches</div>
+              <div class="cat-item-price">From<br />USD 90</div>
             </div>
-            <img src="Image/tech/8.png" alt="Smart watches"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/8.png" alt="Smart watches" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Gaming set</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 35</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Gaming set</div>
+              <div class="cat-item-price">From<br />USD 35</div>
             </div>
-            <img src="Image/tech/3.png" alt="Gaming set"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/3.png" alt="Gaming set" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Laptops & PC</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 340</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Laptops & PC</div>
+              <div class="cat-item-price">From<br />USD 340</div>
             </div>
-            <img src="Image/tech/2.png" alt="Laptops & PC"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/2.png" alt="Laptops & PC" class="cat-item-img" />
           </div>
-          <div
-            style="padding: 16px; border-right: 1px solid var(--border); display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Smartphones</div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 19</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Smartphones</div>
+              <div class="cat-item-price">From<br />USD 19</div>
             </div>
-            <img src="Image/tech/9.png" alt="Smartphones"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/9.png" alt="Smartphones" class="cat-item-img" />
           </div>
-          <div style="padding: 16px; display: flex; justify-content: space-between;">
-            <div>
-              <div style="font-size: 15px; color: var(--dark); font-weight: 500; margin-bottom: 4px;">Electric kattle
-              </div>
-              <div style="font-size: 13px; color: var(--muted);">From<br />USD 240</div>
+          <div class="cat-item">
+            <div class="cat-item-info">
+              <div class="cat-item-name">Electric kattle</div>
+              <div class="cat-item-price">From<br />USD 240</div>
             </div>
-            <img src="Image/tech/1.png" alt="Electric kattle"
-              style="height: 60px; object-fit: contain; align-self: flex-end;" />
+            <img src="Image/tech/1.png" alt="Electric kattle" class="cat-item-img" />
           </div>
         </div>
       </div>
@@ -589,36 +500,36 @@
   </section>
 
   <!-- ======================== INQUIRY FORM SECTION ======================== -->
-  <section aria-label="Send Inquiry" style="margin: 20px 0;">
+  <section class="inquiry-section" aria-label="Send Inquiry">
     <div class="container">
-      <div style="background: linear-gradient(90deg, #2B7DF3 0%, #2B7DF3 40%, rgba(43,125,243,0.6) 100%), url('Image/Banner.png') center/cover; border-radius: var(--radius-lg); display: flex; align-items: stretch; justify-content: space-between; overflow: hidden; min-height: 420px; position: relative;">
+      <div class="inquiry-box">
         
-        <div style="padding: 40px; color: #fff; flex: 1; display: flex; flex-direction: column; justify-content: flex-start; padding-top: 50px; position: relative; z-index: 2;">
-          <h2 style="font-size: 32px; font-weight: 600; line-height: 1.25; margin-bottom: 20px; max-width: 440px;">An easy way to send<br>requests to all suppliers</h2>
-          <p style="font-size: 15px; opacity: 0.9; max-width: 380px; line-height: 1.5;">Lorem ipsum dolor sit amet, consectetur adipisicing<br>elit, sed do eiusmod tempor incididunt.</p>
+        <div class="inquiry-content">
+          <h2 class="inquiry-title">An easy way to send<br>requests to all suppliers</h2>
+          <p class="inquiry-text">Lorem ipsum dolor sit amet, consectetur adipisicing<br>elit, sed do eiusmod tempor incididunt.</p>
         </div>
 
-        <div style="padding: 30px; position: relative; z-index: 2; width: 500px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;">
-          <div style="background: #fff; border-radius: var(--radius); padding: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 100%;">
-            <h3 style="font-size: 18px; font-weight: 600; color: var(--dark); margin-bottom: 20px;">Send quote to suppliers</h3>
-            <form id="inquiryForm" novalidate onsubmit="event.preventDefault();" style="display: flex; flex-direction: column; gap: 16px;">
-              <input type="text" placeholder="What item you need?" style="width: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; color: var(--dark); outline: none; background: #fff;" />
-              <textarea placeholder="Type more details" style="width: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; color: var(--dark); outline: none; height: 90px; resize: none; background: #fff;"></textarea>
-              <div style="display: flex; gap: 12px;">
-                <input type="text" placeholder="Quantity" style="flex: 1; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; color: var(--dark); outline: none; background: #fff;" />
-                <div style="flex: 1; position: relative;">
-                  <select style="width: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; color: var(--dark); outline: none; appearance: none; background: #fff; cursor: pointer;">
+        <div class="inquiry-form-wrapper">
+          <div class="inquiry-card">
+            <h3 class="inquiry-card-title">Send quote to suppliers</h3>
+            <form id="inquiryForm" novalidate onsubmit="event.preventDefault();" class="inquiry-form">
+              <input type="text" placeholder="What item you need?" class="form-control" />
+              <textarea placeholder="Type more details" class="form-control inquiry-textarea"></textarea>
+              <div class="form-row">
+                <input type="text" placeholder="Quantity" class="form-control" />
+                <div class="select-wrap">
+                  <select class="form-control">
                     <option value="pcs">Pcs</option>
                     <option value="kg">Kg</option>
                     <option value="box">Box</option>
                   </select>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); pointer-events: none;">
+                  <svg class="select-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="6 9 12 15 18 9"></polyline>
                   </svg>
                 </div>
               </div>
-              <div style="margin-top: 4px;">
-                <button type="submit" class="btn btn-primary" style="padding: 12px 24px; font-weight: 500; font-size: 15px; border-radius: var(--radius);">Send inquiry</button>
+              <div class="inquiry-btn-wrap">
+                <button type="submit" class="btn btn-primary inquiry-btn">Send inquiry</button>
               </div>
             </form>
           </div>
@@ -632,8 +543,8 @@
   <section class="recommended-section" aria-label="Recommended Items">
     <div class="container">
       <div class="section-header">
-        <h2>Recommended items</h2>
-        <a href="shop.html">View all &rarr;</a>
+        <h2 class="section-title">Recommended items</h2>
+        <a href="shop.html" class="view-all">View all &rarr;</a>
       </div>
       <div class="recommended-grid">
         <a href="product.html" class="product-card">
@@ -642,8 +553,7 @@
             <div class="p-price">$78.99 <span>$99.00</span></div>
             <div class="p-name">Men's casual T-shirt slim fit collection</div>
             <div class="p-shipping">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:12px;height:12px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shipping-icon">
                 <path d="M5 12h14m-7-7 7 7-7 7" />
               </svg>
               Free Shipping
@@ -656,8 +566,7 @@
             <div class="p-price">$120.00 <span>$150.00</span></div>
             <div class="p-name">Women's summer floral dress collection</div>
             <div class="p-shipping">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:12px;height:12px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shipping-icon">
                 <path d="M5 12h14m-7-7 7 7-7 7" />
               </svg>
               Free Shipping
@@ -670,8 +579,7 @@
             <div class="p-price">$89.00</div>
             <div class="p-name">Portable game console 4K ultra gaming</div>
             <div class="p-shipping">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:12px;height:12px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shipping-icon">
                 <path d="M5 12h14m-7-7 7 7-7 7" />
               </svg>
               Free Shipping
@@ -691,8 +599,7 @@
             <div class="p-price">$12.99</div>
             <div class="p-name">Bestseller programming book collection 2024</div>
             <div class="p-shipping">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:12px;height:12px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shipping-icon">
                 <path d="M5 12h14m-7-7 7 7-7 7" />
               </svg>
               Free Shipping
@@ -712,8 +619,7 @@
             <div class="p-price">$119.00 <span>$149.00</span></div>
             <div class="p-name">4K action camera waterproof sports camera</div>
             <div class="p-shipping">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:12px;height:12px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shipping-icon">
                 <path d="M5 12h14m-7-7 7 7-7 7" />
               </svg>
               Free Shipping
@@ -740,8 +646,7 @@
             <div class="p-price">$45.00 <span>$60.00</span></div>
             <div class="p-name">Slim fit casual jogger pants streetwear</div>
             <div class="p-shipping">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                style="width:12px;height:12px">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="shipping-icon">
                 <path d="M5 12h14m-7-7 7 7-7 7" />
               </svg>
               Free Shipping
@@ -752,71 +657,66 @@
     </div>
   </section>
 
-  <!-- ======================== OUR EXTRA SERVICES ======================== -->
-  <section aria-label="Our Extra Services" style="padding: 30px 0;">
+  <section class="services-section" aria-label="Our Extra Services">
     <div class="container">
-      <h2 style="font-size: 24px; font-weight: 600; color: var(--dark); margin-bottom: 24px;">Our extra services</h2>
-      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+      <h2 class="section-title">Our extra services</h2>
+      <div class="services-grid">
 
         <!-- Service 1 -->
-        <div style="background: #fff; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; position: relative;">
-          <div style="height: 120px; width: 100%; position: relative;">
-            <img src="Image/sourse from industry hubs.jpg" alt="Source from Industry Hubs"
-              style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;" />
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="Image/sourse from industry hubs.jpg" alt="Source from Industry Hubs" class="service-img" />
           </div>
-          <div style="padding: 20px 20px 24px 20px; font-size: 15px; color: var(--dark); font-weight: 500; line-height: 1.4;">
+          <div class="service-info">
             Source from<br>Industry Hubs
           </div>
-          <div style="position: absolute; top: 92px; right: 20px; width: 55px; height: 55px; background: #d1e7fd; border: 2px solid #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon">
               <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/>
             </svg>
           </div>
         </div>
 
         <!-- Service 2 -->
-        <div style="background: #fff; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; position: relative;">
-          <div style="height: 120px; width: 100%; position: relative;">
-            <img src="Image/customize your products.jpg" alt="Customize Your Products"
-              style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;" />
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="Image/customize your products.jpg" alt="Customize Your Products" class="service-img" />
           </div>
-          <div style="padding: 20px 20px 24px 20px; font-size: 15px; color: var(--dark); font-weight: 500; line-height: 1.4;">
+          <div class="service-info">
             Customize Your<br>Products
           </div>
-          <div style="position: absolute; top: 92px; right: 20px; width: 55px; height: 55px; background: #d1e7fd; border: 2px solid #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon">
               <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/>
             </svg>
           </div>
         </div>
 
         <!-- Service 3 -->
-        <div style="background: #fff; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; position: relative;">
-          <div style="height: 120px; width: 100%; position: relative;">
-            <img src="Image/fast shipping through air and sea.jpg" alt="Fast reliable shipping"
-              style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;" />
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="Image/fast shipping through air and sea.jpg" alt="Fast reliable shipping" class="service-img" />
           </div>
-          <div style="padding: 20px 20px 24px 20px; font-size: 15px; color: var(--dark); font-weight: 500; line-height: 1.4;">
+          <div class="service-info">
             Fast, reliable shipping<br>by ocean or air
           </div>
-          <div style="position: absolute; top: 92px; right: 20px; width: 55px; height: 55px; background: #d1e7fd; border: 2px solid #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon">
               <path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2z"/>
             </svg>
           </div>
         </div>
 
         <!-- Service 4 -->
-        <div style="background: #fff; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; position: relative;">
-          <div style="height: 120px; width: 100%; position: relative;">
-            <img src="Image/product monitoring.jpg" alt="Product monitoring and inspection"
-              style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;" />
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="Image/product monitoring.jpg" alt="Product monitoring and inspection" class="service-img" />
           </div>
-          <div style="padding: 20px 20px 24px 20px; font-size: 15px; color: var(--dark); font-weight: 500; line-height: 1.4;">
+          <div class="service-info">
             Product monitoring<br>and inspection
           </div>
-          <div style="position: absolute; top: 92px; right: 20px; width: 55px; height: 55px; background: #d1e7fd; border: 2px solid #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="service-icon">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/>
             </svg>
           </div>
@@ -827,98 +727,98 @@
   </section>
 
   <!-- ======================== SUPPLIERS BY REGION ======================== -->
-  <section aria-label="Suppliers by Region" style="padding-bottom: 40px;">
+  <section class="regions-section" aria-label="Suppliers by Region">
     <div class="container">
-      <h2 style="font-size: 24px; font-weight: 600; color: var(--dark); margin-bottom: 24px;">Suppliers by region</h2>
-      <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px 10px;">
+      <h2 class="section-title">Suppliers by region</h2>
+      <div class="regions-grid">
 
         <!-- Arabic Emirates -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=AE.png" alt="Arabic Emirates" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">Arabic Emirates</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.ae</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=AE.png" alt="Arabic Emirates" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">Arabic Emirates</div>
+            <div class="region-site">shopname.ae</div>
           </div>
         </a>
 
         <!-- Australia -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=AU.png" alt="Australia" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">Australia</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.ae</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=AU.png" alt="Australia" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">Australia</div>
+            <div class="region-site">shopname.ae</div>
           </div>
         </a>
 
         <!-- United States -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=US.png" alt="United States" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">United States</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.ae</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=US.png" alt="United States" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">United States</div>
+            <div class="region-site">shopname.ae</div>
           </div>
         </a>
 
         <!-- Russia -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=RU.png" alt="Russia" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">Russia</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.ru</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=RU.png" alt="Russia" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">Russia</div>
+            <div class="region-site">shopname.ru</div>
           </div>
         </a>
 
         <!-- Italy -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=IT.png" alt="Italy" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">Italy</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.it</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=IT.png" alt="Italy" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">Italy</div>
+            <div class="region-site">shopname.it</div>
           </div>
         </a>
 
         <!-- Denmark -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=DK.png" alt="Denmark" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">Denmark</div>
-            <div style="font-size: 13px; color: var(--muted);">denmark.com.dk</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=DK.png" alt="Denmark" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">Denmark</div>
+            <div class="region-site">denmark.com.dk</div>
           </div>
         </a>
 
         <!-- France -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=FR.png" alt="France" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">France</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.com.fr</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=FR.png" alt="France" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">France</div>
+            <div class="region-site">shopname.com.fr</div>
           </div>
         </a>
 
         <!-- Arabic Emirates (2nd row) -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=AE.png" alt="Arabic Emirates" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">Arabic Emirates</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.ae</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=AE.png" alt="Arabic Emirates" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">Arabic Emirates</div>
+            <div class="region-site">shopname.ae</div>
           </div>
         </a>
 
         <!-- China -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=CN.png" alt="China" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">China</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.ae</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=CN.png" alt="China" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">China</div>
+            <div class="region-site">shopname.ae</div>
           </div>
         </a>
 
         <!-- Great Britain -->
-        <a href="shop.html" style="display: flex; align-items: flex-start; gap: 12px; text-decoration: none; color: inherit;">
-          <img src="Image/flags/Property 1=GB.png" alt="Great Britain" style="width: 28px; height: 20px; object-fit: cover; border-radius: 2px; margin-top: 2px;" />
-          <div>
-            <div style="font-size: 15px; color: var(--dark); margin-bottom: 2px;">Great Britain</div>
-            <div style="font-size: 13px; color: var(--muted);">shopname.co.uk</div>
+        <a href="shop.html" class="region-item">
+          <img src="Image/flags/Property 1=GB.png" alt="Great Britain" class="flag-icon" />
+          <div class="region-info">
+            <div class="region-name">Great Britain</div>
+            <div class="region-site">shopname.co.uk</div>
           </div>
         </a>
 
@@ -927,101 +827,101 @@
   </section>
 
   <!-- ======================== FOOTER ======================== -->
-  <footer style="background: #fff; border-top: 1px solid var(--border);">
+  <footer class="site-footer">
     <div class="container">
       
       <!-- Footer Top / Main Columns -->
-      <div style="display: flex; justify-content: space-between; padding: 40px 0 30px; gap: 20px;">
+      <div class="footer-top">
         
         <!-- Brand Column -->
-        <div style="flex: 2; max-width: 250px;">
-          <a href="index.html" style="display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px; text-decoration: none;">
-            <div style="width: 38px; height: 38px; background: #6da2fc; border-radius: 8px; display: flex; align-items: center; justify-content: center; opacity: 0.9;">
-              <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="footer-logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24">
                 <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
               </svg>
             </div>
-            <span style="font-size: 24px; font-weight: 700; color: #8cb1fa; letter-spacing: -0.5px;">Brand</span>
+            <span class="logo-text">Brand</span>
           </a>
-          <p style="font-size: 14px; color: #8B96A5; line-height: 1.6; margin-bottom: 20px;">
+          <p class="brand-desc">
             Best information about the company gies here but now lorem ipsum is
           </p>
-          <div style="display: flex; gap: 10px;">
-            <a href="#" style="width: 32px; height: 32px; border-radius: 50%; background: #bdc4cd; color: #fff; display: flex; align-items: center; justify-content: center;">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width: 14px; height: 14px;"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
             </a>
-            <a href="#" style="width: 32px; height: 32px; border-radius: 50%; background: #bdc4cd; color: #fff; display: flex; align-items: center; justify-content: center;">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width: 14px; height: 14px;"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
             </a>
-            <a href="#" style="width: 32px; height: 32px; border-radius: 50%; background: #bdc4cd; color: #fff; display: flex; align-items: center; justify-content: center;">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width: 14px; height: 14px;"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             </a>
-            <a href="#" style="width: 32px; height: 32px; border-radius: 50%; background: #bdc4cd; color: #fff; display: flex; align-items: center; justify-content: center;">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 14px; height: 14px;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
-            <a href="#" style="width: 32px; height: 32px; border-radius: 50%; background: #bdc4cd; color: #fff; display: flex; align-items: center; justify-content: center;">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width: 14px; height: 14px;"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#bdc4cd"/></svg>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#bdc4cd"/></svg>
             </a>
           </div>
         </div>
 
         <!-- Links Columns -->
-        <div style="flex: 1;">
-          <h4 style="font-size: 15px; font-weight: 600; color: #1C1C1C; margin-bottom: 12px;">About</h4>
-          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;">
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">About Us</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Find store</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Categories</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Blogs</a></li>
+        <div class="footer-col">
+          <h4 class="footer-title">About</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Find store</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Blogs</a></li>
           </ul>
         </div>
         
-        <div style="flex: 1;">
-          <h4 style="font-size: 15px; font-weight: 600; color: #1C1C1C; margin-bottom: 12px;">Partnership</h4>
-          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;">
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">About Us</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Find store</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Categories</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Blogs</a></li>
+        <div class="footer-col">
+          <h4 class="footer-title">Partnership</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Find store</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Blogs</a></li>
           </ul>
         </div>
 
-        <div style="flex: 1;">
-          <h4 style="font-size: 15px; font-weight: 600; color: #1C1C1C; margin-bottom: 12px;">Information</h4>
-          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;">
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Help Center</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Money Refund</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Shipping</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Contact us</a></li>
+        <div class="footer-col">
+          <h4 class="footer-title">Information</h4>
+          <ul class="footer-links">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Money Refund</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Contact us</a></li>
           </ul>
         </div>
 
-        <div style="flex: 1;">
-          <h4 style="font-size: 15px; font-weight: 600; color: #1C1C1C; margin-bottom: 12px;">For users</h4>
-          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;">
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Login</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Register</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">Settings</a></li>
-            <li><a href="#" style="font-size: 14px; color: #8B96A5; text-decoration: none;">My Orders</a></li>
+        <div class="footer-col">
+          <h4 class="footer-title">For users</h4>
+          <ul class="footer-links">
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Register</a></li>
+            <li><a href="#">Settings</a></li>
+            <li><a href="#">My Orders</a></li>
           </ul>
         </div>
 
         <!-- Apps Column -->
-        <div style="flex: 1.5;">
-          <h4 style="font-size: 15px; font-weight: 600; color: #1C1C1C; margin-bottom: 14px;">Get app</h4>
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            <a href="#" style="display: flex; align-items: center; gap: 8px; background: #1C1C1C; color: #fff; padding: 6px 12px; border-radius: 6px; text-decoration: none; width: 130px; border: 1px solid #1C1C1C;">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width: 20px; height: 20px;"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M12.03 7.25c-.15-2.23 1.66-4.07 3.72-4.25.29 2.58-2.02 4.5-3.72 4.25z"/></svg>
-              <div style="display: flex; flex-direction: column; line-height: 1;">
-                <span style="font-size: 9px; opacity: 0.8;">Download on the</span>
-                <span style="font-size: 13px; font-weight: 500;">App Store</span>
+        <div class="footer-col footer-apps">
+          <h4 class="footer-title">Get app</h4>
+          <div class="app-buttons">
+            <a href="#" class="app-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M12.03 7.25c-.15-2.23 1.66-4.07 3.72-4.25.29 2.58-2.02 4.5-3.72 4.25z"/></svg>
+              <div class="app-btn-text">
+                <span class="app-btn-sub">Download on the</span>
+                <span class="app-btn-main">App Store</span>
               </div>
             </a>
-            <a href="#" style="display: flex; align-items: center; gap: 8px; background: #1C1C1C; color: #fff; padding: 6px 12px; border-radius: 6px; text-decoration: none; width: 130px; border: 1px solid #1C1C1C;">
-              <svg viewBox="0 0 24 24" fill="currentColor" style="width: 20px; height: 20px;"><path d="M17.5 12l-10-7v14l10-7z"/></svg>
-              <div style="display: flex; flex-direction: column; line-height: 1;">
-                <span style="font-size: 9px; opacity: 0.8;">GET IT ON</span>
-                <span style="font-size: 13px; font-weight: 500;">Google Play</span>
+            <a href="#" class="app-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 12l-10-7v14l10-7z"/></svg>
+              <div class="app-btn-text">
+                <span class="app-btn-sub">GET IT ON</span>
+                <span class="app-btn-main">Google Play</span>
               </div>
             </a>
           </div>
@@ -1031,13 +931,13 @@
     </div>
 
     <!-- Footer Bottom -->
-    <div style="background: #eef1f4; border-top: 1px solid var(--border); padding: 16px 0;">
-      <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
-        <p style="font-size: 14px; color: #505050; margin: 0;">&copy; 2023 Ecommerce.</p>
-        <div style="display: flex; align-items: center; gap: 6px; cursor: pointer;">
-          <img src="Image/flags/Property 1=US.png" alt="US" style="width: 20px; height: 14px; object-fit: cover; border-radius: 2px;" />
-          <span style="font-size: 14px; color: #505050;">English</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="#505050" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 14px; height: 14px; margin-left: 2px;"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p class="copyright">&copy; 2023 Ecommerce.</p>
+        <div class="footer-lang-selector">
+          <img src="Image/flags/Property 1=US.png" alt="US" class="lang-flag" />
+          <span class="lang-text">English</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lang-arrow"><polyline points="18 15 12 9 6 15"></polyline></svg>
         </div>
       </div>
     </div>
